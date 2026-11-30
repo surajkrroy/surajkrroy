@@ -7,20 +7,15 @@ I am a computer science learner building practical software and developing skill
 
 ## Featured Projects
 
-### 01 — [Kissan Mitra](https://github.com/surajkrroy/Kissan-Mitra) | MERN + AI
+### 01 — [Kissan Mitra](https://github.com/surajkrroy/Kissan-Mitra)
 
-A farmer-to-buyer marketplace and my flagship full-stack applied AI project.
+Farmer-to-buyer marketplace prototype built with React and Express. My contribution focuses on frontend development.
 
-- Current: React marketplace frontend and Express API prototype.
-- Target stack: MongoDB, Express, React, Node.js and Python AI services.
-- Planned AI MVP: mandi price forecasting and a government schemes RAG assistant with citations.
-- Optional later feature: plant disease detection.
-
-**Status:** Core prototype; AI integration planned.
+**Status:** Frontend and API prototype.
 
 ### 02 — [ML Journey](https://github.com/surajkrroy/ml-journey) | AI/ML Practice
 
-A repository for documenting hands-on AI/ML learning through code, notebooks, experiments and reproducible projects as they are completed.
+Hands-on AI/ML learning and programming practice.
 
 **Current milestone:** Python, Jupyter and Git development environment setup.
 
