@@ -3,7 +3,7 @@
 
 ## About Me
 
-I am a computer science learner building practical software and developing skills in applied AI and machine learning. My portfolio focuses on three core initiatives: Kissan Mitra, my project-first AI/ML roadmap, and CampusEats.
+I am a computer science learner building practical software and developing skills in applied AI and machine learning. I practice Data Structures and Algorithms (DSA) in Java. My portfolio focuses on three core initiatives: Kissan Mitra, my project-first AI/ML roadmap, and CampusEats.
 
 ## Featured Projects
 
@@ -38,6 +38,7 @@ A campus-focused food delivery project intended to simplify ordering within a co
 
 | Domain | Technologies | Status |
 | --- | --- | --- |
+| DSA & problem solving | Java, data structures and algorithms | Regular practice |
 | Frontend | React, Vite, Tailwind CSS, JavaScript | Project experience |
 | Backend | Node.js, Express, REST APIs | Practical learning |
 | Databases | MongoDB, SQL | Learning |
@@ -46,6 +47,7 @@ A campus-focused food delivery project intended to simplify ordering within a co
 | Engineering | Git, GitHub, testing, Docker, MLOps | Git practice; further skills planned |
 
 <p>
+<img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
 <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
 <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
