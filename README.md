@@ -3,7 +3,7 @@
 
 ## About Me
 
-I am a computer science learner building practical software and developing skills in applied AI and machine learning. I practice Data Structures and Algorithms (DSA) in Java. My portfolio focuses on three core initiatives: Kissan Mitra, my project-first AI/ML roadmap, and CampusEats.
+I am a computer science learner building practical software and developing skills in applied AI and machine learning. I practice Data Structures and Algorithms (DSA) in Java. My portfolio focuses on three core initiatives: Kissan Mitra, hands-on AI/ML learning, and CampusEats.
 
 ## Featured Projects
 
@@ -18,15 +18,13 @@ A farmer-to-buyer marketplace and my flagship full-stack applied AI project.
 
 **Status:** Core prototype; AI integration planned.
 
-### 02 — [ML Journey](https://github.com/surajkrroy/ml-journey) | AI/ML Roadmap V5
+### 02 — [ML Journey](https://github.com/surajkrroy/ml-journey) | AI/ML Practice
 
-A project-first AI/ML learning system with a 66-week calendar, 720 planned active study hours, nine planned projects plus development setup, progress tracking, study logs, tests and deployment milestones.
+A repository for documenting hands-on AI/ML learning through code, notebooks, experiments and reproducible projects as they are completed.
 
-[**Explore V5 dashboard source**](https://github.com/surajkrroy/ml-journey/blob/main/docs/index.html)
+**Current milestone:** Python, Jupyter and Git development environment setup.
 
-**Learning path:** Data analytics → classical ML → MLOps → forecasting → computer vision → GPT → RAG → agents and MCP → Kissan Mitra AI 2.0.
-
-**Status:** Active learning; roadmap milestones are planned, not completed.
+**Status:** Active learning.
 
 ### 03 — [CampusEats](https://github.com/surajkrroy/campuseats)
 
@@ -42,9 +40,8 @@ A campus-focused food delivery project intended to simplify ordering within a co
 | Frontend | React, Vite, Tailwind CSS, JavaScript | Project experience |
 | Backend | Node.js, Express, REST APIs | Practical learning |
 | Databases | MongoDB, SQL | Learning |
-| AI / ML | Python, NumPy, pandas, scikit-learn, statistics | V5 learning path |
-| Applied AI | Deep learning, LLMs, RAG, agents, MCP | Planned |
-| Engineering | Git, GitHub, testing, Docker, MLOps | Git practice; further skills planned |
+| AI / ML | Python, Jupyter | Currently learning |
+| Developer tools | Git, GitHub, VS Code | Hands-on practice |
 
 <p>
 <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
